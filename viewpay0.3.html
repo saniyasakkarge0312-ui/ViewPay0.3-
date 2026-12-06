@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>ViewPay | Creator Marketplace</title>
+<style>
+:root{--bg:#080a0e;--card:#10151c;--line:#252c35;--cyan:#08d9e8;--mint:#00d49a;--txt:#f5f7fb;--muted:#929cac}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.5 Inter,system-ui,Arial}button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{max-width:1200px;margin:auto;padding:0 30px}.top{height:94px;border-bottom:1px solid #20252d;background:#090b0f;position:sticky;top:0;z-index:5}.topin{height:100%;display:flex;align-items:center;justify-content:space-between}.logo{width:70px;height:70px;border-radius:22px;background:var(--cyan);display:grid;place-items:center;color:#061014;font-size:34px;font-weight:950}.switch{display:flex;padding:7px;border:1px solid #29313a;background:#10151b;border-radius:22px}.switch button{border:0;border-radius:15px;padding:15px 25px;background:none;color:var(--muted);font-weight:700}.switch .on{background:var(--cyan);color:#041014}.hamb{background:none;border:0;color:var(--muted);font-size:28px}.menu{display:none;position:absolute;right:30px;top:82px;background:#151b23;border:1px solid var(--line);border-radius:14px;padding:10px}.menu.show{display:grid}.menu button{background:none;color:white;border:0;padding:12px;text-align:left}.hero{padding:50px 0 20px}.eyebrow,.micro,.tag{font:13px ui-monospace,monospace;letter-spacing:3px;color:var(--cyan);text-transform:uppercase}.eyebrow:before{content:"●";margin-right:12px}.hero h1{font-size:clamp(43px,7vw,76px);line-height:1.04;letter-spacing:-2px;margin:28px 0}.accent{color:var(--cyan)}.hero p{font-size:clamp(18px,2.4vw,24px);line-height:1.7;color:var(--muted);max-width:760px;margin:0}.withdrawbox{margin-top:34px;border:1px solid #075441;background:#071512;border-radius:22px;padding:24px 32px;width:max-content;min-width:330px}.micro{color:#5cb89e}.withdrawbox strong{display:block;color:#67e0bd;font:700 30px ui-monospace;margin-top:10px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:45px 0 75px}.stat{min-height:220px;border:1px solid var(--line);border-radius:30px;background:var(--card);padding:28px;display:flex;flex-direction:column;justify-content:space-between}.ico{width:66px;height:66px;border-radius:22px;background:#07302b;color:#24d4a5;display:grid;place-items:center;font-size:29px}.ico.cyan{background:#092b31;color:var(--cyan)}.ico.gold{background:#302716;color:#f5b942}.stat strong{font:500 clamp(29px,3vw,42px) ui-monospace;letter-spacing:-2px}.stat small{display:block;color:var(--muted);font-size:16px;margin-top:7px}.tag{color:#657181;font-size:11px;letter-spacing:1.5px}.sectionhead{border:1px solid var(--line);border-radius:30px;padding:38px;background-color:#0e131a;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:84px 84px;margin-bottom:26px}.sectionhead h2{font-size:clamp(29px,4vw,42px);margin:20px 0 10px}.sectionhead p{font-size:19px;line-height:1.6;color:var(--muted);max-width:760px;margin:0}.filters{display:flex;gap:6px;overflow:auto;margin-top:30px;padding:5px;background:#080b10;border:1px solid var(--line);border-radius:17px;width:max-content;max-width:100%}.filters button{white-space:nowrap;background:none;border:0;color:var(--muted);padding:12px 17px;border-radius:12px}.filters .sel{background:#222831;color:white}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-bottom:80px}.campaign,.businessbox{border:1px solid var(--line);background:var(--card);border-radius:30px;padding:32px;min-width:0}.camphead{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.identity{display:flex;gap:13px;align-items:center}.initial{width:70px;height:70px;border-radius:22px;background:#1c2531;color:var(--cyan);font-weight:850;font-size:22px;display:grid;place-items:center;flex-shrink:0}.subtle{color:var(--muted)}.verified{border:1px solid #075d4b;background:#092820;color:#69e5c1;padding:7px 12px;border-radius:22px;white-space:nowrap;font-weight:700}.campname{font-size:28px;line-height:1.3;margin:7px 0 22px}.desc{color:var(--muted);font-size:18px;line-height:1.7;min-height:65px}.ratebox{display:grid;grid-template-columns:1fr 1fr;background:#090c11;border:1px solid #202832;border-radius:21px;padding:23px;margin:25px 0}.ratebox strong{display:block;font:700 29px ui-monospace;margin-top:9px}.rate{color:var(--cyan)}.platform{display:inline-block;border:1px solid #29323c;color:var(--muted);border-radius:12px;padding:8px 13px;margin-bottom:22px}.action{width:100%;border:0;border-radius:14px;padding:17px;background:var(--cyan);color:#041014;font-size:18px;font-weight:800;display:flex;justify-content:space-between}.green{background:var(--mint)}.hidden{display:none!important}.businessbox{margin:20px 0 80px}.businessbox h2{font-size:30px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 15px}.field{margin:13px 0}.field label{display:block;color:var(--muted);font-size:13px;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;background:#090d12;border:1px solid #303945;color:white;border-radius:12px;padding:13px}.field textarea{min-height:85px}.wide{grid-column:1/-1}.float{position:fixed;right:5%;bottom:24px;z-index:4;background:var(--mint);border:0;color:#032018;padding:19px 26px;border-radius:40px;font-weight:850;font-size:17px;box-shadow:0 12px 35px #00d49a38}.modalbg{position:fixed;inset:0;background:#000b;display:grid;place-items:center;padding:18px;z-index:10}.modal{width:min(480px,100%);background:#111820;border:1px solid #34404b;border-radius:22px;padding:25px}.modal p{color:var(--muted)}.modalrow{display:flex;gap:10px;margin-top:18px}.modalrow button{flex:1}.secondary{background:#1a222c;color:white;border:1px solid var(--line);padding:13px;border-radius:12px}.toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);background:#eafff8;color:#06251d;padding:13px 20px;border-radius:13px;font-weight:750;z-index:20}.empty{grid-column:1/-1;padding:40px;text-align:center;border:1px dashed #38414c;border-radius:22px;color:var(--muted)}
+@media(max-width:760px){.top{height:144px}.logo{width:70px;height:70px}.switch button{padding:16px 18px;font-size:16px}.stats{grid-template-columns:1fr;margin:65px 0}.stat{min-height:285px;padding:40px}.cards{grid-template-columns:1fr}.campaign{padding:34px 38px}.campname{font-size:30px}.formgrid{grid-template-columns:1fr}.wide{grid-column:auto}.sectionhead{padding:38px}.float{right:5%;bottom:22px}}@media(min-width:761px){.hero{padding-top:65px}.stat{min-height:205px}.stat .tag{margin-top:10px;display:block}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="top">
+    <div class="wrap topin">
+        <div class="logo">V</div>
+        <div class="switch">
+    <button id="creatorTab" class="on" onclick="setRole('creator')">✧ Creator</button>
+    <button id="businessTab" onclick="setRole('business')">▱ Business</button>
+</div>
+    <button class="hamb" onclick="document.getElementById('menu').classList.toggle('show')">☰
+    </button>
+    <div class="menu" id="menu">
+        <button onclick="document.getElementById('top').scrollIntoView()">
+            Dashboard</button>
+        <button onclick="document.getElementById('market').scrollIntoView()">
+            Marketplace</button>
+        <button onclick="profile()">Edit profile</button>
+        <button onclick="resetDemo()">Reset demo data
+        </button>
+    </div></div>
+</header>
+<main class="wrap" id="top">
+    <section class="hero">
+        <div class="eyebrow" id="eyebrow">
+    Creator command centre</div>
+    <h1 id="headline">Turn attention into<br>
+        <span class="accent">income.</span></h1>
+        <p id="intro">Find high-signal campaigns,
+             post with confidence and earn from every verified view.</p>
+        <div class="withdrawbox" id="withdrawbox">
+            <div class="micro"> AVAILABLE TO WITHDRAW</div>
+            <strong id="balance">₹1,860</strong></div>
+        </section>
+<section class="stats" id="stats"></section>
+<section id="market">
+    <div class="sectionhead">
+    <div class="eyebrow" id="marketEyebrow">Marketplace / live opportunities</div>
+    <h2 id="marketTitle">Campaigns worth your<br>next post.
+    </h2><p id="marketSub">Rates are shown per 1,000 verified views. No hidden commission,
+         no guessing. 
+    </p><div class="filters" id="filters">
+        <button class="sel" onclick="filter('All categories',this)">
+        All categories</button>
+        <button onclick="filter('Wellness',this)">Wellness</button>
+        <button onclick="filter('Test',this)">Test</button>
+        <button onclick="filter('Grooming',this)">groomig
+        </button>
+        <button onclick="filter('Fashion',this)">Fashion</button>
+        <button onclick="filter('Technology',this)">Technology
+
+        </button></div></div>
+        <div class="cards" id="cards"></div></section>
+<section class="businessbox hidden" id="businessTools">
+    <div class="eyebrow">
+    Business / campaign studio
+</div><h2>Launch a campaign.</h2>
+<p class="subtle">Set your creator rate, define your cap and publish an opportunity.</p>
+<form id="form" onsubmit="createCampaign(event)">
+    <div class="formgrid"><div class="field">
+        <label>Campaign name</label>
+        <input id="cName" required placeholder="Summer Skin Reset"></div>
+    <div class="field"><label>Category</label>
+        <select id="cCategory">
+        <option>Wellness</option>
+        <option>Grooming</option><option>Fashion</option><option>Technology</option>
+        <option>Food</option><option>Travel</option><option>Test</option>
+    </select></div><div class="field"><label>Pay per 1K views (₹)</label>
+        <input id="cRate" type="number" min="1" value="18" required></div><div class="field">
+            <label>Creator cap (₹)</label><input id="cCap" type="number" min="1" value="25000" required>
+        </div><div class="field"><label>Platform</label><select id="cPlatform"><option>Reels</option>
+            <option>YouTube</option><option>TikTok</option><option>Shorts</option>
+            <option>Any platform</option></select></div><div class="field"><label>
+                Brand initials</label><input id="cInitials" maxlength="3" placeholder="VP"></div>
+                <div class="field wide"><label>Campaign description</label>
+                    <textarea id="cDesc" placeholder="Tell creators what to promote...">
+                    </textarea></div></div><button class="action" type="submit">Publish campaign <span>↗</span>
+                    </button></form><h2>Your campaigns</h2><div id="mine"></div></section></main>
+<button class="float" id="withdrawBtn" onclick="withdrawModal()">▣ &nbsp; Withdraw ₹500</button>
+<div id="modal"></div><div id="toast"></div>
+<script>   
+const KEY='viewpay_recreation_v3';let role='creator',cat='All categories';
+let db=JSON.parse(localStorage.getItem(KEY)||'null')||{creator:{name:'Creator Demo'
+,balance:1860,pending:282,views:107700,earned:12480,applied:[]},business:{name:'Brand Studio'},
+campaigns:[{id:'1',category:'Wellness',title:'Browser Launch Campaign',initials:'BL',desc:'A browser-created campaign for trusted wellness creators.',rate:18,cap:25000,platform:'Reels',verified:true},{id:'2',category:'Test',title:'API Smoke Campaign',initials:'AS',desc:'Smoke test campaign for the public API.',rate:12,cap:300,platform:'TikTok',verified:true},{id:'3',category:'Grooming',title:'Summer Skin Reset',initials:'SS',desc:'Show your audience a quick, honest grooming routine using our new summer essentials.',rate:18,cap:32000,platform:'Reels',verified:true},{id:'4',category:'Fashion',title:'Everyday Fits Edit',initials:'EF',desc:'Style a versatile everyday look and share your personal take with your audience.',rate:22,cap:18000,platform:'Instagram',verified:true}],apps:[],withdrawals:[]};
+function save(){localStorage.setItem(KEY,JSON.stringify(db))}
+function rs(n){return '₹'+Number(n||0).toLocaleString('en-IN')}
+function safe(s){return String(s??'').replace(/[&<>"']/g,c=>
+({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function notify(s){let t=document.getElementById('toast');t.textContent=s;
+t.classList.remove('hidden');setTimeout(()=>t.classList.add('hidden'),2500)}
+function setRole(r){role=r;creatorTab.classList.toggle('on',r==='creator');
+businessTab.classList.toggle('on',r==='business');businessTools.classList.toggle
+('hidden',r!=='business');withdrawbox.classList.toggle('hidden',r!=='creator');
+withdrawBtn.classList.toggle('hidden',r!=='creator');eyebrow.textContent=r==='creator'?'Creator command centre':
+'Business command centre';headline.innerHTML=r==='creator'?'Turn attention into<br><span class="accent">income.</span>':'Turn campaigns into<br><span class="accent">real impact.</span>';intro.textContent=r==='creator'?'Find high-signal campaigns, post with confidence and earn from every verified view.':'Reach the right creators, launch performance-led campaigns and pay for verified views.';marketEyebrow.textContent=r==='creator'?'Marketplace / live opportunities':'Campaign marketplace / creator network';marketTitle.innerHTML=r==='creator'?'Campaigns worth your<br>next post.':'Opportunities for your<br>next campaign.';marketSub.textContent=r==='creator'?'Rates are shown per 1,000 verified views. No hidden commission, no guessing.':'Explore live campaigns and see what creators can earn per 1,000 verified views.';filters.classList.toggle('hidden',r!=='creator');renderStats();renderCards();renderMine()}
+function renderStats(){let a=role==='creator'?[['▣','',rs(db.creator.balance),'Withdrawable balance','MOCK WALLET'],['◷','gold',rs(db.creator.pending),'Pending view revenue','IN AUDIT'],['⌁','cyan',(db.creator.views/1000).toFixed(1)+'K','Verified views','ALL TIME'],['ⓢ','',rs(db.creator.earned),'Lifetime earned','SINCE JOINING']]:[['◈','cyan',db.campaigns.filter(c=>c.userMade).length,'Live campaigns','PUBLISHED'],['♧','',db.apps.length,'Creator applications','ALL CAMPAIGNS'],['₹','gold','₹0','Campaign spend','DEMO LEDGER'],['✓','cyan','ViewPay','Performance marketplace','PAY PER VIEW']];stats.innerHTML=a.map(x=>`<article class="stat"><div class="ico ${x[1]}">${x[0]}</div><div><strong>${x[2]}</strong><small>${x[3]}</small><span class="tag">${x[4]}</span></div></article>`).join('');balance.textContent=rs(db.creator.balance)}
+function filter(c,b){cat=c;document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');renderCards()}
+function renderCards(){let arr=db.campaigns.filter(c=>role==='business'||cat==='All categories'||c.category===cat);cards.innerHTML=arr.length?arr.map(c=>`<article class="campaign"><div class="camphead"><div class="identity"><div class="initial">${safe(c.initials)}</div><div><div class="subtle">${safe(c.category)} / Brand campaign</div><h3 class="campname">${safe(c.title)}</h3></div></div><span class="verified">☑ Verified</span></div><p class="desc">${safe(c.desc)}</p><div class="ratebox"><div><span class="tag">PAY PER 1K VIEWS</span><strong class="rate">${rs(c.rate)}</strong></div><div><span class="tag">CREATOR CAP</span><strong>${rs(c.cap)}</strong></div></div><span class="platform">${safe(c.platform)}</span>${role==='creator'?`<button class="action" onclick="apply('${c.id}')">Apply to campaign <span>↗</span></button>`:`<button class="secondary" onclick="notify('Campaign: ${safe(c.title)}')">View campaign ↗</button>`}</article>`).join(''):'<div class="empty">No campaigns in this category yet.</div>'}
+function apply(id){if(db.creator.applied.includes(id)){notify('You have already applied to this campaign.');return}db.creator.applied.push(id);db.apps.push({id:Date.now(),campaign:id,status:'Applied'});save();renderStats();notify('Application submitted successfully!')}
+function createCampaign(e){e.preventDefault();let c={id:'c'+Date.now(),category:cCategory.value,title:cName.value.trim(),initials:(cInitials.value.trim()||'BR').toUpperCase(),desc:cDesc.value.trim()||'A new creator campaign. Check the details and apply.',rate:+cRate.value,cap:+cCap.value,platform:cPlatform.value,verified:true,userMade:true};if(!c.title||c.rate<1||c.cap<1)return;db.campaigns.unshift(c);save();e.target.reset();renderCards();renderStats();renderMine();notify('Campaign published to marketplace!')}
+function renderMine(){let a=db.campaigns.filter(c=>c.userMade);mine.innerHTML=a.length?a.map(c=>`<p style="padding:14px 0;border-bottom:1px solid var(--line)"><b>${safe(c.title)}</b><br><span class="subtle">${safe(c.category)} · ${rs(c.rate)} / 1K views · cap ${rs(c.cap)}</span></p>`).join(''):'<p class="subtle">No campaigns published yet.</p>'}
+function modal(html){document.getElementById('modal').innerHTML=`<div class="modalbg" onclick="if(event.target===this)closeModal()"><div class="modal">${html}</div></div>`}function closeModal(){modal.innerHTML=''}
+function withdrawModal(){modal(`<h2>Withdraw earnings</h2><p>Request a demo withdrawal from your available balance. Minimum withdrawal is ₹500.</p><div class="field"><label>Available balance</label><input value="${rs(db.creator.balance)}" disabled></div><div class="field"><label>Amount (₹)</label><input id="wAmount" type="number" min="500" max="${db.creator.balance}" value="500"></div><div class="field"><label>UPI ID (demo only)</label><input id="wUpi" placeholder="name@upi"></div><div class="modalrow"><button class="secondary" onclick="closeModal()">Cancel</button><button class="action green" onclick="requestWithdraw()">Request payout</button></div><p style="font-size:12px">Demo only: no real money is transferred.</p>`)}
+function requestWithdraw(){let n=+document.getElementById('wAmount').value,u=document.getElementById('wUpi').value.trim();if(n<500||n>db.creator.balance||!u.includes('@')){notify('Enter a valid amount and UPI ID.');return}db.creator.balance-=n;db.withdrawals.push({amount:n,upi:u,status:'Requested'});save();closeModal();renderStats();notify('Demo withdrawal request submitted.')}
+function profile(){document.getElementById('menu').classList.remove('show');modal(`<h2>ViewPay profile</h2><p>Update your demo account name.</p><div class="field"><label>${role==='creator'?'Creator name':'Business name'}</label><input id="pName" value="${safe(db[role].name)}"></div><button class="action" onclick="saveProfile()">Save profile <span>✓</span></button>`)}
+function saveProfile(){db[role].name=document.getElementById('pName').value.trim()||db[role].name;save();closeModal();notify('Profile saved.')}
+function resetDemo(){if(confirm('Reset all demo changes and restore sample campaigns?')){localStorage.removeItem(KEY);location.reload()}}
+renderStats();renderCards();renderMine();
+</script></body></html>
